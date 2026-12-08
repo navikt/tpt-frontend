@@ -17,12 +17,12 @@ export function ComplianceBanner() {
         <BodyShort size="medium">
           {t("targetsBasedOn")}{" "}
           <Link
-            href="https://etterlevelse.ansatt.nav.no/krav/267/3"
+            href="https://etterlevelse.ansatt.nav.no/krav/267/4"
             target="_blank"
             rel="noopener noreferrer"
             inlineText
           >
-            K267.3 <ExternalLinkIcon aria-hidden />
+            K267.4 <ExternalLinkIcon aria-hidden />
           </Link>
         </BodyShort>
       </HStack>
