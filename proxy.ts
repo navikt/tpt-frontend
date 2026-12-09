@@ -14,7 +14,7 @@ export function buildCsp(nonce: string, isDev: boolean): string {
     img-src 'self' blob: data:;
     font-src https://cdn.nav.no;
     base-uri 'self';
-    form-action 'self';
+    form-action 'self' https://telemetry.nav.no;
     frame-ancestors 'none';
     upgrade-insecure-requests;
   `
