@@ -7,10 +7,10 @@ const handleI18nRouting = createMiddleware(routing);
 export function buildCsp(nonce: string, isDev: boolean): string {
   return `
     default-src 'none';
-    script-src 'strict-dynamic' 'nonce-${nonce}' ${isDev ? "'unsafe-eval'" : ""};
+    script-src 'strict-dynamic' 'nonce-${nonce}' ${isDev ? "'unsafe-eval'" : ""} https://cdn.nav.no;
     style-src 'self' 'nonce-${nonce}' 'unsafe-hashes' 'sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=' https://cdn.nav.no;
     style-src-attr 'unsafe-inline' https://cdn.nav.no;
-    connect-src 'self' https://cdn.nav.no https://telemetry.nav.no;
+    connect-src 'self' https://cdn.nav.no https://telemetry.nav.no https://reops-event-proxy.nav.no https://reops-event-proxy.ekstern.dev.nav.no;
     img-src 'self' blob: data:;
     font-src https://cdn.nav.no;
     base-uri 'self';
