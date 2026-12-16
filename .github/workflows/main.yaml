@@ -22,7 +22,7 @@ jobs:
       - uses: pnpm/action-setup@v6.1.1
         with:
           version: '12'
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: '26'
           registry-url: 'https://npm.pkg.github.com/'
@@ -37,7 +37,7 @@ jobs:
         with:
           team: appsec
           build_secrets: NODE_AUTH_TOKEN=${{ secrets.READER_TOKEN }}
-      - uses: nais/deploy/actions/deploy@6a9dcd6df697ec2d38edc78cadb0b9acd1232f50 # v3
+      - uses: nais/deploy/actions/deploy@1ead4f74856225c2cb9edfe1acbf508407175dc0 # v3
         env:
           CLUSTER: prod-gcp
           RESOURCE: .nais/nais.yaml
@@ -53,7 +53,7 @@ jobs:
       - uses: pnpm/action-setup@v6.1.1
         with:
           version: '12'
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: '26'
           registry-url: 'https://npm.pkg.github.com/'
@@ -89,6 +89,6 @@ jobs:
           format: 'sarif'
           scanners: 'secret'
           output: 'trivy.sarif'
-      - uses: github/codeql-action/upload-sarif@v4.39.3
+      - uses: github/codeql-action/upload-sarif@v4.39.6
         with:
           sarif_file: 'trivy.sarif'
