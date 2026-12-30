@@ -11,7 +11,7 @@ workflows:
         - 'aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25'
         - 'github/codeql-action@v4.39.6'
         - 'nais/deploy@1ead4f74856225c2cb9edfe1acbf508407175dc0'
-        - 'nais/docker-build-push@v0'
+        - 'nais/docker-build-push@v1'
         - 'nais/login@40b72a35a18ddf2ad74b632461139ab838cc2a2f'
         - 'pnpm/action-setup@v6.1.1'
     '.github/workflows/prs.yaml':
@@ -95,16 +95,15 @@ dependencies:
         commit: 'sha1-7c6bc770dae815cd3e89ee6cdf493a5fab2cc093'
         owner_id: 71461757
         repo_id: 407242578
-    'nais/attest-sign@c02a0aedb111660e9fcf79e505753d6a7af4dcd5':
-        ref: 'v2.1.0'
-        commit: 'sha1-c02a0aedb111660e9fcf79e505753d6a7af4dcd5'
+    'nais/attest-sign@537dde3388f9cc7712a0c98a21e9d10fccbca8aa':
+        ref: 'v2.1.13'
+        commit: 'sha1-537dde3388f9cc7712a0c98a21e9d10fccbca8aa'
         owner_id: 29488289
         repo_id: 617411776
         uses:
             - 'actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
-            - 'aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25'
-            - 'oras-project/setup-oras@005458ad77f1c8facd38a094e4af2e69e5607ff4'
-            - 'sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6'
+            - 'oras-project/setup-oras@ac735097e22fe643015b0d19645f7c9a69942128'
+            - 'sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab'
     'nais/deploy@1ead4f74856225c2cb9edfe1acbf508407175dc0':
         ref: 'deploy-v3'
         commit: 'sha1-1ead4f74856225c2cb9edfe1acbf508407175dc0'
@@ -112,16 +111,15 @@ dependencies:
         repo_id: 166402203
         uses:
             - 'nais/setup@fb8692f65df9c904e2cdac5d395630ac876abdcf'
-    'nais/docker-build-push@v0':
-        ref: 'v0'
-        commit: 'sha1-dd7421d5068057a020ca46ead966c26190c516b1'
+    'nais/docker-build-push@v1':
+        ref: 'v1'
+        commit: 'sha1-2cbd64fdee88210aa12d6e871b4672f036a55ee7'
         owner_id: 29488289
         repo_id: 590934741
         uses:
             - 'docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc'
             - 'docker/metadata-action@dc802804100637a589fabce1cb79ff13a1411302'
-            - 'nais/attest-sign@c02a0aedb111660e9fcf79e505753d6a7af4dcd5'
-            - 'nais/login@40b72a35a18ddf2ad74b632461139ab838cc2a2f'
+            - 'nais/attest-sign@537dde3388f9cc7712a0c98a21e9d10fccbca8aa'
     'nais/login@40b72a35a18ddf2ad74b632461139ab838cc2a2f':
         ref: 'v0'
         commit: 'sha1-40b72a35a18ddf2ad74b632461139ab838cc2a2f'
@@ -141,9 +139,9 @@ dependencies:
         commit: 'sha1-70455df4433fac78f20d5a248f9ebf07ccac11fe'
         owner_id: 11848947
         repo_id: 982732266
-    'oras-project/setup-oras@005458ad77f1c8facd38a094e4af2e69e5607ff4':
-        ref: 'v2.0.2'
-        commit: 'sha1-005458ad77f1c8facd38a094e4af2e69e5607ff4'
+    'oras-project/setup-oras@ac735097e22fe643015b0d19645f7c9a69942128':
+        ref: 'v2.0.4'
+        commit: 'sha1-ac735097e22fe643015b0d19645f7c9a69942128'
         owner_id: 81890686
         repo_id: 590286646
     'pnpm/action-setup@v6.1.1':
@@ -151,8 +149,8 @@ dependencies:
         commit: 'sha1-73e46992e05b19abd31f2f3c20e0e7370d762115'
         owner_id: 21320719
         repo_id: 262289747
-    'sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6':
-        ref: 'v4.1.2'
-        commit: 'sha1-6f9f17788090df1f26f669e9d70d6ae9567deba6'
+    'sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab':
+        ref: 'v4.1.4'
+        commit: 'sha1-881c63bd87e38389154debd8331404ce7ca8a3ab'
         owner_id: 71096353
         repo_id: 351211695
